@@ -1,16 +1,12 @@
 class Rin < Formula
   desc "Deploy and manage your team of AI agents"
   homepage "https://github.com/w3lt/rin"
-  version "0.2.2"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on arch: :arm64
-
-    on_arm do
-      url "https://github.com/w3lt/rin/releases/download/v0.2.2/rin-aarch64-apple-darwin.tar.gz"
-      sha256 "abaddae1c1584b10d5288e459372c7d88609925d3525959462f3dbe491499456"
-    end
+    url "https://github.com/w3lt/rin/releases/download/v0.2.2/rin-aarch64-apple-darwin.tar.gz"
+    sha256 "abaddae1c1584b10d5288e459372c7d88609925d3525959462f3dbe491499456"
   end
 
   on_linux do
