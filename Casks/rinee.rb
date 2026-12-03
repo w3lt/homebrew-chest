@@ -1,6 +1,6 @@
 cask "rinee" do
-  version "0.1.0"
-  sha256 "ed970b103c54ab30495a6547ed350827c65a5769e86a85a3c6653769d1a9713c"
+  version "0.1.3"
+  sha256 "5106c357db8c52f76fe33041bc689572277d570d0592449448041ccad6e9f9e1"
 
   url "https://github.com/w3lt/rinee/releases/download/v#{version}/rinee-aarch64-apple-darwin.tar.gz"
   name "rinee"
