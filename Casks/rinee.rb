@@ -1,14 +1,18 @@
 cask "rinee" do
-  version "0.2.3"
-  sha256 "d4237a9f7580cf1b3088c3066ce7b0b8a320dc265123ca5aec64a12bee29f3c1"
+  version "0.3.0"
+  sha256 "8fd9b1e1e24f59052a4f60535dceb5b739ea0635fa9e89992b0d1360b4fe8ca1"
 
   url "https://github.com/w3lt/rinee/releases/download/v#{version}/rinee-aarch64-apple-darwin.tar.gz"
   name "rinee"
-  desc "Live-preview Rin editor with beautiful PDF export"
-  homepage "https://github.com/w3lt/rinee"
+  desc "Rin onee-sama is the only thing you need"
+  homepage "https://w3lt.github.io/rinee/"
+  conflicts_with cask: "rinee@dev"
 
   depends_on arch: :arm64
   depends_on :macos
+
+  # The app updates itself; Homebrew leaves it to.
+  auto_updates true
 
   app "rinee.app"
 
